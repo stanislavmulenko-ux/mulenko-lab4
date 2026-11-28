@@ -1,0 +1,88 @@
+/* Стилі сторінок. Лабораторна робота №4, варіант 2 */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333333;
+  background-color: #f4f6f8;
+}
+
+#header, #footer {
+  background-color: #1f4e79;
+  color: #ffffff;
+  text-align: center;
+  padding: 5px 20px;
+}
+
+#header h1 {
+  margin: 10px 0 0;
+}
+
+#content {
+  width: 60%;
+  margin: 20px auto;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 10px 20px 20px;
+  border-radius: 6px;
+}
+
+h2 {
+  color: #1f4e79;
+  border-bottom: 2px solid #1f4e79;
+  padding-bottom: 4px;
+}
+
+form label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  font-size: 16px;
+  background-color: #1f4e79;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2e75b6;
+}
+
+a {
+  color: #1f4e79;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #dbe5f1;
+}
+
+.bar {
+  display: inline-block;
+  height: 14px;
+  background-color: #2e75b6;
+  vertical-align: middle;
+}
+
+.message {
+  color: #388e3c;
+  font-weight: bold;
+}
